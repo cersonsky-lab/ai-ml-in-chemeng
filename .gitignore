@@ -1,0 +1,14 @@
+# Never commit these: plaintext instructor material, access codes, lecture sources
+private/
+*.tex
+*.aux
+*.log
+*.nav
+*.snm
+*.toc
+*.vrb
+archive/
+.env
+*.pw
+pw.txt
+.DS_Store
